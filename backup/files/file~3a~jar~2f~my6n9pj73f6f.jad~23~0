@@ -1,0 +1,10 @@
+MIDlet-Name: Opera Mini 8.0
+MIDlet-Version: 8.0
+MIDlet-Vendor: GiaiTri321.Pro
+MIDlet-Jar-URL: https://taptin.net/tai-tap-tin/opera-mini-8-0-jar/15622
+MIDlet-Jar-Size: 332899
+MIDlet-1: Opera Mini 8.0, /i.png, Browser
+MicroEdition-Configuration: CLDC-1.0
+MicroEdition-Profile: MIDP-2.0
+MIDlet-Icon: /i.png
+MIDlet-Info-URL: http://mini.opera.com/
